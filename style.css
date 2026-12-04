@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 32px 20px;
+    color: #173b36;
+    background-color: #eaf3ef;
+    background-image:
+        linear-gradient(rgba(23, 59, 54, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(23, 59, 54, 0.045) 1px, transparent 1px);
+    background-size: 28px 28px;
+    font-family: "Trebuchet MS", "Avenir Next", sans-serif;
+}
+
+#p1 {
+    width: min(100%, 520px);
+    min-height: 260px;
+    margin: 0;
+    padding: 24px 30px 28px;
+    border: 1px solid #c8d8d1;
+    border-top: 8px solid #ef7358;
+    background: #fffefa;
+    box-shadow: 12px 12px 0 #c5d8ce;
+    color: #173b36;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 36px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+#p1::before {
+    display: block;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #dce6e1;
+    color: #46766b;
+    content: "VREDNOSTI  /  10 BROJEVA";
+    font-family: "Trebuchet MS", "Avenir Next", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#p1::after {
+    display: block;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #dce6e1;
+    color: #ef7358;
+    content: "700 < VREDNOST < 2000";
+    font-family: "Trebuchet MS", "Avenir Next", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#p1:empty {
+    display: flex;
+    flex-direction: column;
+}
+
+#p1:empty::after {
+    margin-top: auto;
+    border-top: 0;
+    color: #718780;
+    content: "Nema vrednosti ovog puta :(";
+    font-size: 16px;
+    font-weight: 400;
+}
+
+@media (max-width: 480px) {
+    #p1 {
+        min-height: 230px;
+        padding: 20px 22px 24px;
+        font-size: 30px;
+    }
+}
