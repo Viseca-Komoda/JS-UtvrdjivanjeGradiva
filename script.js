@@ -12,4 +12,4 @@ const izmedju = kopija.filter(v => v > 700 && v < 2000);
 p1.innerHTML = izmedju.join("<br>");
 
 const vece = kopija.filter(v => v > 1200);
-const smanjeni = kopija.map(v => v * 0.9);
+const smanjeni = vece.map(v => v * 0.9);
